@@ -1,0 +1,10 @@
+target/
+.DS_Store
+artifacts/
+captures/
+.env*
+*.pem
+*.key
+*.p12
+.idea/
+.vscode/

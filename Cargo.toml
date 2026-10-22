@@ -1,0 +1,22 @@
+[package]
+name = "event-horizon"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.88"
+description = "A native Rust / OpenGL Schwarzschild black hole observatory"
+license = "MIT"
+
+[dependencies]
+eframe = { version = "=0.31.1", default-features = false, features = ["glow", "default_fonts", "x11", "wayland"] }
+png = "0.17.16"
+
+[[bin]]
+name = "event-horizon"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true
